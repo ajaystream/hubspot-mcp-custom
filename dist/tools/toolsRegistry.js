@@ -22,6 +22,7 @@ import { GetSchemasTool } from './objects/getSchemaTool.js';
 import { GetHubspotLinkTool } from './links/getHubspotLinkTool.js';
 import { WorkflowsListTool } from './workflows/listWorkflowsTool.js';
 import { GetWorkflowTool } from './workflows/getWorkflowTool.js';
+import { RefreshTokenTool } from './oauth/refreshTokenTool.js';
 // Register all tools
 registerTool(new UserCredentialsTool());
 registerTool(new ObjectListTool());
@@ -44,3 +45,4 @@ registerTool(new GetSchemasTool());
 registerTool(new GetHubspotLinkTool());
 registerTool(new WorkflowsListTool());
 registerTool(new GetWorkflowTool());
+registerTool(new RefreshTokenTool());
